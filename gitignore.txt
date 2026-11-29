@@ -1,0 +1,14 @@
+# python stuff
+__pycache__/
+*.pyc
+
+# virtual env
+.venv/
+venv/
+
+# generated files, anyone can recreate these by running the scripts
+data/*.pt
+data/vocab.json
+checkpoints/
+
+.DS_Store
