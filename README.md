@@ -1,6 +1,6 @@
 # Apna GPT
 
-Hi, I'm **Harshit Bora** 👋
+Hi, I'm **Harshit Bora** 
 
 I'm trying to create something of value by learning and building new projects with real consistency, and posting them here. As an AI Engineer, I'm working to keep up with the advancements artificial intelligence keeps bringing. This project is my attempt at making **my own GPT**.
 
