@@ -52,9 +52,10 @@ def main():
     parser.add_argument("--batch_size", type=int, default=32)
     parser.add_argument("--lr", type=float, default=3e-4)
     parser.add_argument("--eval_every", type=int, default=250)
+    parser.add_argument("--seed", type=int, default=42)
     args = parser.parse_args()
 
-    torch.manual_seed(42)
+    torch.manual_seed(args.seed)
     device = pick_device()
     print(f"training on: {device}")
 
