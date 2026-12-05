@@ -58,6 +58,9 @@ def main():
     device = pick_device()
     print(f"training on: {device}")
 
+        if not os.path.exists("data/vocab.json"):
+        raise SystemExit("data not found, run: python prepare_data.py")
+
     tok = CharTokenizer.load("data/vocab.json")
     train_data = torch.load("data/train.pt")
     val_data = torch.load("data/val.pt")
