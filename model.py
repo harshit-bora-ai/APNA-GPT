@@ -153,6 +153,8 @@ class ApnaGPT(nn.Module):
 
     @torch.no_grad()
     def generate(self, idx, max_new_tokens, temperature=1.0, top_k=None):
+                if temperature <= 0:
+            raise ValueError("temperature must be greater than 0")
         for _ in range(max_new_tokens):
             # the model only knows block_size positions, so keep the last 128 chars
             context = idx[:, -self.cfg.block_size:]
